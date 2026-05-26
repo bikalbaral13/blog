@@ -1,0 +1,165 @@
+{
+  "profile": {
+    "name": "Bikal Baral",
+    "tagline": "Software Developer · Civil Engineer · AI & Automation",
+    "photo": "assets/profile.jpg",
+    "location": "Pokhara, Nepal",
+    "bio": "A versatile software developer with a strong foundation in civil engineering, AI, 3D automation, and electronics. Began my career at Softwel Pvt. Ltd. building .NET-based drainage design software, and have since expanded into computational design, BIM automation, computer vision, NLP, and AI-driven systems. Passionate about innovative algorithms, scalable automation pipelines, and intelligent applications that bridge multiple disciplines.",
+    "resume": "assets/cv.pdf"
+  },
+  "contact": {
+    "email": "bikalbaral13@gmail.com",
+    "phone": "+977 9843919929",
+    "phone_alt": "+977 9814176522",
+    "blog": "https://bikalbaral13.wordpress.com",
+    "github": "",
+    "linkedin": ""
+  },
+  "skills": [
+    {
+      "group": "Programming & Automation",
+      "items": ["Python", "VB.NET", "Ruby", "VBA", "Google Script", ".NET Framework", "Civil/Electronics Automation"]
+    },
+    {
+      "group": "Backend & Frontend",
+      "items": ["FastAPI", "React", "React Flow (n8n-style)"]
+    },
+    {
+      "group": "3D & BIM",
+      "items": ["Blender", "SketchUp", "IFC", "GLB", "DXF", "AutoCAD"]
+    },
+    {
+      "group": "AI & ML",
+      "items": ["OpenCV", "YOLOv8", "NLP", "Speech Recognition", "LangChain", "Gemini", "OpenAI", "Music AI"]
+    },
+    {
+      "group": "Web Crawling & OCR",
+      "items": ["Firecrawl", "Playwright", "Computer Use", "PaddleOCR", "DocTR", "PyTesseract"]
+    },
+    {
+      "group": "Data Pipelines",
+      "items": ["PDF ↔ DOCX ↔ HTML ↔ MD ↔ JSON", "AWS Pipelines"]
+    },
+    {
+      "group": "Databases",
+      "items": ["Pinecone", "Qdrant", "Neo4j"]
+    },
+    {
+      "group": "Electronics",
+      "items": ["Arduino", "Sensors", "Bluetooth", "IoT Prototypes", "Musical Instruments"]
+    },
+    {
+      "group": "Tools",
+      "items": ["AutoCAD", "MS Office Automation", "GIS", "Photoshop", "Video Editing", "Cursor"]
+    },
+    {
+      "group": "Languages",
+      "items": ["Nepali", "English", "Hindi"]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Computational Design",
+      "summary": "Algorithms for floor plan generation, optimized layouts, polygon subdivision, and centerline/skeletonization of irregular polygons (rivers, roads, house plans).",
+      "tags": ["Python", "Geometry", "Algorithms"]
+    },
+    {
+      "title": "BIM & 3D Automation",
+      "summary": "Automated IFC file generation in Python. Converted 2D DXF plans into 3D Blender models with procedural textures, UV mapping, and animations.",
+      "tags": ["Blender", "IFC", "DXF", "Python"]
+    },
+    {
+      "title": "Computer Vision",
+      "summary": "Trained OpenCV cascade classifiers and applied YOLOv8 for real-time image detection across multiple use cases.",
+      "tags": ["OpenCV", "YOLOv8", "ML"]
+    },
+    {
+      "title": "Report Automation",
+      "summary": "Automated hydropower feasibility reports and academic documents — formatted Word docs generated with AI + Python pipelines.",
+      "tags": ["Python", "DOCX", "AI"]
+    },
+    {
+      "title": "Nepali NLP Chatbot",
+      "summary": "Audio chatbot for Nepali language using GPT integration with speech recognition.",
+      "tags": ["NLP", "GPT", "Speech"]
+    },
+    {
+      "title": "AI Agent Workflows",
+      "summary": "Modular AI workflows built with FastAPI + React Flow (n8n-style). Integrated Gemini/OpenAI tools for automation pipelines.",
+      "tags": ["FastAPI", "React Flow", "LangChain"]
+    },
+    {
+      "title": "Web Crawling & OCR",
+      "summary": "Web scraping systems with Firecrawl and Playwright. Automated text/table extraction from scanned PDFs and images using PaddleOCR, DocTR, PyTesseract.",
+      "tags": ["Firecrawl", "Playwright", "OCR"]
+    },
+    {
+      "title": "Music AI",
+      "summary": "Music transcription tools using LLMs and ML-based accompaniment separation. Vocal/instrumental stem separation pipelines.",
+      "tags": ["Audio", "ML", "LLM"]
+    },
+    {
+      "title": "Electronics & Instruments",
+      "summary": "Gesture-based controllers, Bluetooth-controlled car, environmental sensors, and electronic musical instruments.",
+      "tags": ["Arduino", "IoT", "Bluetooth"]
+    },
+    {
+      "title": "SketchUp & AutoCAD Plugins",
+      "summary": "Excel ↔ SketchUp plugins for building data automation. Automated cost/volume calculation and 3D plan generation.",
+      "tags": ["Ruby", "VBA", "SketchUp"]
+    },
+    {
+      "title": "Desktop & Excel Apps",
+      "summary": "VB.NET sewerage design and evapotranspiration tools. Excel add-ins and Google Sheets solvers.",
+      "tags": ["VB.NET", "Excel", "Google Sheets"]
+    }
+  ],
+  "experience": [
+    {
+      "role": "Independent Developer & Educator",
+      "org": "Self-employed",
+      "period": "Present",
+      "details": [
+        "Teach SketchUp coding and mathematics on YouTube",
+        "Mentor students in coding, civil engineering, and electronics",
+        "Build open-source tools and tutorials for computational design and automation"
+      ]
+    },
+    {
+      "role": "Software Developer & Civil Engineer",
+      "org": "Softwel Pvt. Ltd.",
+      "period": "Early career",
+      "details": [
+        "Built drainage system design software in VB.NET (.NET Framework)",
+        "Implemented optimization algorithms for water supply networks"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "MSc in Hydropower Engineering",
+      "school": "Pokhara University",
+      "period": "2023 — 2025",
+      "score": "CGPA 3.52"
+    },
+    {
+      "degree": "BE in Civil Engineering",
+      "school": "Central Campus Pulchowk, Tribhuvan University",
+      "period": "2014 — 2017",
+      "score": "72.61% (First Division with Distinction)"
+    },
+    {
+      "degree": "Intermediate (Science)",
+      "school": "SOS Hermann Gmeiner College, Pokhara",
+      "period": "2012 — 2014",
+      "score": "83.3% (Distinction)"
+    },
+    {
+      "degree": "SLC",
+      "school": "Motherland Higher Secondary School, Pokhara",
+      "period": "2011",
+      "score": "87% (Distinction)"
+    }
+  ],
+  "interests": ["Mathematics", "Research", "Writing", "Travelling", "AI & CS", "Electronics", "Flute", "Guitar"]
+}

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bikal Baral — Personal Site</title>
+  <meta name="description" content="Software developer, civil engineer, and AI/automation builder based in Pokhara, Nepal." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="#home">BB</a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button id="themeToggle" class="theme-btn" aria-label="Toggle theme">◐</button>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <img id="photo" class="photo" alt="" />
+      <div class="hero-text">
+        <h1 id="name"></h1>
+        <p id="tagline" class="tagline"></p>
+        <p id="location" class="muted"></p>
+        <div class="hero-actions">
+          <a id="resumeLink" class="btn primary" download>Download CV</a>
+          <a href="#contact" class="btn">Contact</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <h2>About</h2>
+      <p id="bio"></p>
+    </section>
+
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+      <div id="projectGrid" class="grid"></div>
+    </section>
+
+    <section id="skills" class="section">
+      <h2>Skills</h2>
+      <div id="skillGroups" class="skill-groups"></div>
+    </section>
+
+    <section id="experience" class="section">
+      <h2>Experience</h2>
+      <div id="experienceList" class="timeline"></div>
+
+      <h2 style="margin-top:3rem">Education</h2>
+      <div id="educationList" class="timeline"></div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <ul id="contactList" class="contact-list"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> <span id="footerName"></span> — built with vanilla HTML/CSS/JS.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
