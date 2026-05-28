@@ -1,0 +1,774 @@
+{
+  "profile": {
+    "name": "Bikal Baral",
+    "tagline": "Software Developer · Civil Engineer · AI & Automation",
+    "photo": "/assets/photos/bikal_photo.png",
+    "location": "Pokhara, Nepal",
+    "bio": "A versatile software developer with a strong foundation in civil engineering, AI, 3D automation, and electronics. Began my career at Softwel Pvt. Ltd. building .NET-based drainage design software, and have since expanded into computational design, BIM automation, computer vision, NLP, and AI-driven systems. Passionate about innovative algorithms, scalable automation pipelines, and intelligent applications that bridge multiple disciplines.",
+    "resume": "/assets/cv.pdf"
+  },
+  "contact": {
+    "email": "bikalbaral13@gmail.com",
+    "phone": "+977 9843919929",
+    "phone_alt": "+977 9814176522",
+    "blog": "https://bikalbaral13.wordpress.com",
+    "github": "",
+    "linkedin": ""
+  },
+  "skills": [
+    {
+      "group": "Programming & Automation",
+      "items": [
+        "Python",
+        "VB.NET",
+        "Ruby",
+        "VBA",
+        "Google Script",
+        ".NET Framework",
+        "Civil/Electronics Automation"
+      ]
+    },
+    {
+      "group": "Backend & Frontend",
+      "items": [
+        "FastAPI",
+        "React",
+        "React 19",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS",
+        "React Flow (n8n-style)"
+      ]
+    },
+    {
+      "group": "3D & BIM",
+      "items": [
+        "Blender",
+        "SketchUp",
+        "IFC",
+        "GLB",
+        "DXF",
+        "AutoCAD"
+      ]
+    },
+    {
+      "group": "AI & ML",
+      "items": [
+        "OpenCV",
+        "YOLOv8",
+        "NLP",
+        "Speech Recognition",
+        "LangChain",
+        "Gemini",
+        "OpenAI",
+        "Music AI",
+        "abcjs",
+        "Web MIDI API",
+        "FluidSynth",
+        "Librosa"
+      ]
+    },
+    {
+      "group": "Web Crawling & OCR",
+      "items": [
+        "Firecrawl",
+        "Playwright",
+        "Computer Use",
+        "PaddleOCR",
+        "DocTR",
+        "PyTesseract"
+      ]
+    },
+    {
+      "group": "Data Pipelines",
+      "items": [
+        "PDF ↔ DOCX ↔ HTML ↔ MD ↔ JSON",
+        "AWS Pipelines"
+      ]
+    },
+    {
+      "group": "Databases",
+      "items": [
+        "Pinecone",
+        "Qdrant",
+        "Neo4j"
+      ]
+    },
+    {
+      "group": "Electronics",
+      "items": [
+        "Arduino",
+        "Sensors",
+        "Bluetooth",
+        "IoT Prototypes",
+        "Musical Instruments"
+      ]
+    },
+    {
+      "group": "Tools",
+      "items": [
+        "AutoCAD",
+        "MS Office Automation",
+        "GIS",
+        "Photoshop",
+        "Video Editing",
+        "Cursor"
+      ]
+    },
+    {
+      "group": "Languages",
+      "items": [
+        "Nepali",
+        "English",
+        "Hindi"
+      ]
+    }
+  ],
+  "projectGroups": [
+    {
+      "group": "AI Document & Format Generation",
+      "blurb": "Text-prompt → structured file. One LLM-driven pipeline targeting many formats, plus a converter layer between them.",
+      "projects": [
+        {
+          "title": "Prompt-to-File Generation Suite",
+          "summary": "Unified LLM pipeline that turns natural-language prompts into structured files across many formats, plus a converter layer between them.",
+          "bullets": [
+            "DOCX — reports, question papers, proposals, and a 50+ chapter motivational book (English & Nepali)",
+            "PPTX — slide decks via python-pptx + Jinja2 templates for consistent batch output",
+            "XLSX — spreadsheets with tables, formulas, and charts from plain-text prompts",
+            "DXF — CAD floorplans and mechanical drawings, no manual drafting (Pokhara University)",
+            "KML — Google Earth points, lines, and polygons for GIS workflows",
+            "Cross-format converter — Markdown / PDF / HTML / DOCX / PPTX / JSON / text via pypandoc, pdf2htmlEX, python-docx, python-pptx, and LibreOffice automation"
+          ],
+          "tags": [
+            "LLM",
+            "DOCX",
+            "PPTX",
+            "XLSX",
+            "DXF",
+            "KML",
+            "PDF",
+            "Nepali",
+            "pypandoc",
+            "LibreOffice"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "3D, BIM & Architectural Automation",
+      "blurb": "Turning floorplans, spreadsheets, or natural language into 3D models — across Blender and SketchUp, with parametric and AI-driven pipelines.",
+      "projects": [
+        {
+          "title": "3D Modeling & BIM Automation Suite",
+          "summary": "A spectrum of pipelines that produce 3D models from floorplans, spreadsheets, or natural language — across Blender (AI / parametric) and SketchUp (Ruby plugins).",
+          "bullets": [
+            "2D floorplan → photorealistic 3D render — hybrid RAG over Qdrant + Neo4j for product placement and virtual staging",
+            "Blender AI engine — LLM → structured Blender JSON → headless Blender Python → GLB output with materials, booleans, and modifiers (Pokhara University)",
+            "Parametric Blender modeling — ogee-shaped hydropower spillway with procedural textures and live parameter control",
+            "SketchUp 2D→3D plugin — Ruby, auto wall detection and space-aware furniture placement",
+            "Excel → SketchUp house — non-technical users specify dimensions in a spreadsheet, receive a textured 3D model",
+            "SketchUp cost estimator — real-time construction-cost analysis from the 3D model",
+            "Hydraulic concrete dam in SketchUp — parametric dynamic components (spillways, sluice gates, reservoir levels) for scenario analysis"
+          ],
+          "tags": [
+            "Blender",
+            "SketchUp",
+            "Ruby",
+            "Python",
+            "Parametric",
+            "RAG",
+            "Qdrant",
+            "Neo4j",
+            "GLB",
+            "Hydropower"
+          ],
+          "media": [
+            {
+              "type": "video",
+              "src": "/assets/videos/site_to_building_footprint.mp4",
+              "caption": "Site → building footprint — automated extraction from a site plan into a parametric 3D footprint."
+            },
+            {
+              "type": "video",
+              "src": "/assets/videos/2d_to_3d_sketchup_plugon.mp4",
+              "caption": "SketchUp 2D → 3D plugin — Ruby plugin auto-detecting walls and lifting a flat floorplan into a 3D SketchUp model."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Computational Geometry & Engineering Algorithms",
+      "projects": [
+        {
+          "title": "Computational Geometry & Civil Engineering Algorithms",
+          "summary": "Algorithms bridging computational geometry and civil/hydraulic engineering — from network skeletonization to triangulation and pipe-network analysis.",
+          "bullets": [
+            "Skeletonization of irregular networks via infinitesimal Voronoi polygons — accurate centerlines for rivers, roads, and building layouts (Master's thesis, Pokhara University)",
+            "Enhanced ear-clipping triangulation for wall structures — angle-based heuristics avoid slivers, respect wall thickness, real-time architectural modeling",
+            "Looped & branched water pipe network analysis — flows, pressures, velocities, and hydraulic metrics for water distribution design"
+          ],
+          "tags": [
+            "Voronoi",
+            "Skeletonization",
+            "Triangulation",
+            "Computational Geometry",
+            "Hydraulics",
+            "Python",
+            "Civil Engineering",
+            "GIS"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Music, Audio & Learning Tools",
+      "blurb": "Generation, transcription, performance, and learning — text-to-MIDI composition, stem-based karaoke pipelines, gesture-driven instruments, and a browser-based ABC notation learner.",
+      "projects": [
+        {
+          "title": "Music Generation, Transcription & Learning Tools",
+          "summary": "From composition to karaoke to learning — a stack of music tools spanning AI generation, audio analysis, custom notation, and a browser-based practice app.",
+          "bullets": [
+            "Music Learner — browser ABC-notation app (React + Vite + TS + Tailwind v4, abcjs, Web MIDI) with sheet music, piano view, falling notes, looping, transposition, metronome",
+            "AI music composition — text → MIDI → audio via PyFluidSynth, with sheet music exports as PDF/LaTeX, guitar tabs, and Sargam notation",
+            "Karaoke + lyrical video pipeline — stem separation, lyric transcription, timing alignment, OpenCV/MoviePy rendering",
+            "Music transcription & instrument re-synthesis — Librosa pitch detection re-renders on flute, piano, or synth with karaoke accompaniment",
+            "Custom flute notation language — textual encoding of pitch/octave/sustain/rest, compiled to MIDI/WAV via MIDIUtil + FluidSynth",
+            "Gesture-controlled instrument — Arduino + HC-SR04 ultrasonic sensors mapping hand distance to musical scales"
+          ],
+          "tags": [
+            "React",
+            "Vite",
+            "TypeScript",
+            "abcjs",
+            "Web MIDI",
+            "MIDI",
+            "PyFluidSynth",
+            "Librosa",
+            "Stem Separation",
+            "MoviePy",
+            "Arduino",
+            "Gemini"
+          ],
+          "links": [
+            { "label": "Music Learner — GitHub", "url": "https://github.com/bikalbaral13/Music" }
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Computer Vision & OCR Pipelines",
+      "projects": [
+        {
+          "title": "Vision & OCR Pipelines",
+          "summary": "Real-time perception and document-scale OCR, both wired to LLMs for context-aware classification and summaries.",
+          "bullets": [
+            "Object detection — YOLOv8 fine-tuned on custom datasets with OpenCV preprocessing; Gemini/OpenAI for context-aware descriptions and classification",
+            "PDF data extraction — PaddleOCR + Doctr + PyTesseract with pdf2image preprocessing; Gemini validates and batch-processes thousands of pages into JSON/CSV"
+          ],
+          "tags": [
+            "YOLOv8",
+            "OpenCV",
+            "PaddleOCR",
+            "Doctr",
+            "PyTesseract",
+            "Gemini",
+            "OpenAI"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "RAG & Knowledge Systems",
+      "projects": [
+        {
+          "title": "RAG Query Pipeline with Neo4j and Qdrant",
+          "summary": "Hybrid Retrieval-Augmented Generation pipeline combining Neo4j (graph queries) and Qdrant (vector similarity) with LLM reasoning for contextual question answering and enterprise knowledge management at scale.",
+          "tags": [
+            "RAG",
+            "Neo4j",
+            "Qdrant",
+            "LLM"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Astrology & Vedic Computation",
+      "blurb": "Vedic astrology engines combining astronomical computation (Swiss Ephemeris / astronomy-engine, Lahiri ayanamsha) with traditional Vedic rules — divisional charts, Ashtakoot Milan, Rashi compatibility — exposed both as Python+LLM pipelines and as a client-side React app.",
+      "projects": [
+        {
+          "title": "Vedic Astrology Engines & Web App",
+          "summary": "Astronomical computation wired into traditional Vedic rules — exposed both as Python + LLM pipelines and as a no-backend React app.",
+          "bullets": [
+            "Client-side React 19 + Vite + Tailwind app — kundali generation, Ashtakoot Milan (36-guna), and Rashi/name-letter compatibility entirely in the browser",
+            "astronomy-engine for geocentric planetary positions + Lahiri ayanamsha for sidereal longitudes",
+            "nepali-date-converter integration for BS↔AD conversion and a Nepal district dropdown for birthplace",
+            "Outputs personality, health, career, and relationship analysis from name, gender, birth date/time, and location",
+            "Python + Swiss Ephemeris pipeline — full divisional charts D1–D150 with tithi, nakshatra, yoga, and karana, plus LLM-generated personality insights and predictions"
+          ],
+          "tags": [
+            "React 19",
+            "Vite",
+            "Tailwind",
+            "astronomy-engine",
+            "Swiss Ephemeris",
+            "Lahiri Ayanamsha",
+            "Nepali Calendar",
+            "LLM",
+            "Vedic Astrology"
+          ],
+          "links": [
+            { "label": "Web App — GitHub", "url": "https://github.com/bikalbaral13/astrology" }
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Web Crawling & Workflow Automation",
+      "projects": [
+        {
+          "title": "Web Crawling, Browser & Workflow Automation",
+          "summary": "From scrapers to desktop drivers to a visual workflow builder — automation glued together with LLMs for context-aware actions.",
+          "bullets": [
+            "Web crawling with Firecrawl — URL mapping and structured extraction of text, images, and tables into JSON/CSV/DB",
+            "Computer-use automation — Selenium + Playwright + PyAutoGUI for end-to-end desktop and web flows, integrated with AI APIs",
+            "n8n-style workflow builder — React Flow visual editor + FastAPI execution backend, Gemini/OpenAI for AI-powered nodes, with monitoring and logging"
+          ],
+          "tags": [
+            "Firecrawl",
+            "Selenium",
+            "Playwright",
+            "PyAutoGUI",
+            "React Flow",
+            "FastAPI",
+            "Gemini",
+            "OpenAI",
+            "Python"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Electronics & IoT",
+      "projects": [
+        {
+          "title": "Arduino Electronics & IoT Builds",
+          "summary": "Embedded prototypes around sensing, wireless control, and environmental monitoring.",
+          "bullets": [
+            "Bluetooth RC car — Arduino + HC-05/HC-06 with motor drivers, smartphone-driven, modular for sensor/automation extension",
+            "Humidity & temperature monitor — DHT11/DHT22 with LCD/OLED display, modular for data logging and environmental research"
+          ],
+          "tags": [
+            "Arduino",
+            "Bluetooth",
+            "DHT22",
+            "Sensors",
+            "IoT"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Education, Animation & Research",
+      "projects": [
+        {
+          "title": "Educational Animation & Math Research",
+          "summary": "Tools and content that turn abstract math into accessible visuals — AI-driven Manim scenes plus original videos bridging concrete techniques and algebra.",
+          "bullets": [
+            "LLM-powered Manim engine — text prompts → Manim scripts → rendered animations with AI-driven scene composition and timing",
+            "Math research videos — paper-folding to solve quadratic equations, Fibonacci storytelling, Nepal's flag aspect ratio, infinite series via the 'Rule of Diagonalization'"
+          ],
+          "tags": [
+            "Manim",
+            "LLM",
+            "Python",
+            "Mathematics",
+            "Education",
+            "Video"
+          ]
+        }
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "role": "Independent Developer & Educator",
+      "org": "Self-employed",
+      "period": "Present",
+      "details": [
+        "Teach SketchUp coding and mathematics on YouTube",
+        "Mentor students in coding, civil engineering, and electronics",
+        "Build open-source tools and tutorials for computational design and automation"
+      ]
+    },
+    {
+      "role": "Computer Science Teacher",
+      "org": "Gorkha English Boarding School",
+      "period": "April 2024 — April 2025",
+      "details": [
+        "Taught Computer Science to classes 6 through 10",
+        "Designed lesson plans covering fundamentals of computing, programming concepts, and practical skills appropriate to each grade level"
+      ]
+    },
+    {
+      "role": "Secondary School Teacher (Science, Maths, Optional Maths)",
+      "org": "GEF Secondary School, Nayabazaar",
+      "period": "April 2022 — April 2023",
+      "details": [
+        "Taught Science, Mathematics, and Optional Mathematics to secondary-level students for one year",
+        "Prepared students for SEE-level coursework and examinations across all three subjects"
+      ]
+    },
+    {
+      "role": "Teach For Nepal Fellow (2020 Cohort)",
+      "org": "Teach For Nepal — Saraswati Secondary School, Damargaon",
+      "period": "2020",
+      "details": [
+        "Selected as a TFN Fellow committed to applying mathematics and engineering for community development and improving education quality in under-resourced schools",
+        "Placed at Saraswati Secondary School, Damargaon, contributing to classroom teaching and school-level initiatives",
+        "Built on prior leadership with Raleigh International, where I led teams of Nepali and foreign volunteers on community infrastructure and awareness programs",
+        "Profile: https://www.teachfornepal.org/tfn/fellow/Bikal-Baral/"
+      ]
+    },
+    {
+      "role": "Software Developer & Civil Engineer",
+      "org": "Softwel Pvt. Ltd.",
+      "period": "Early career",
+      "details": [
+        "Built drainage system design software in VB.NET (.NET Framework)",
+        "Implemented optimization algorithms for water supply networks"
+      ]
+    },
+    {
+      "role": "Volunteer — Expedition Group",
+      "org": "Raleigh International",
+      "period": "2019 (2 months)",
+      "details": [
+        "Joined the Expedition Group as a volunteer alongside Nepali and international team members",
+        "Contributed to community development activities including infrastructure work and awareness programs in rural placements"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "MSc in Hydropower Engineering",
+      "school": "Pokhara University",
+      "period": "2023 — 2025",
+      "score": "CGPA 3.52"
+    },
+    {
+      "degree": "BE in Civil Engineering",
+      "school": "Central Campus Pulchowk, Tribhuvan University",
+      "period": "2014 — 2017",
+      "score": "72.61% (First Division with Distinction)"
+    },
+    {
+      "degree": "Intermediate (Science)",
+      "school": "SOS Hermann Gmeiner College, Pokhara",
+      "period": "2012 — 2014",
+      "score": "83.3% (Distinction)"
+    },
+    {
+      "degree": "SLC",
+      "school": "Motherland Higher Secondary School, Pokhara",
+      "period": "2011",
+      "score": "87% (Distinction)"
+    }
+  ],
+  "achievements": [
+    {
+      "title": "First Position — District Level Chess Competition",
+      "context": "Class 9 · First district-level chess tournament"
+    },
+    {
+      "title": "Top 10 — National Level Chess Competition",
+      "context": "Class 9 · Bhaktapur"
+    },
+    {
+      "title": "First Position — District Level Quiz Competition",
+      "context": "Class 9"
+    },
+    {
+      "title": "First Position — Nepali Essay Writing Competition",
+      "context": "Class 10 · Held by Nepal Red Cross"
+    },
+    {
+      "title": "First Position — District Level Spelling Contest",
+      "context": "Class 8"
+    },
+    {
+      "title": "Second Position — District Level English Poem Writing Competition",
+      "context": "Class 8"
+    },
+    {
+      "title": "Second Position — Table Tennis Competition",
+      "context": "Class 12"
+    }
+  ],
+  "interests": [
+    "Mathematics",
+    "Research",
+    "Writing",
+    "Travelling",
+    "AI & CS",
+    "Electronics",
+    "Flute",
+    "Guitar"
+  ],
+  "algorithms": [
+    {
+      "group": "Geometry Primitives",
+      "blurb": "The bedrock everything else calls into — analytic formulas over vertex lists, distance fields, and classical computational-geometry building blocks.",
+      "items": [
+        {
+          "name": "Polygon utilities",
+          "summary": "Area (shoelace), area-weighted centroid, perimeter, point-in-polygon, signed area and winding — standard analytic formulas over vertex lists."
+        },
+        {
+          "name": "Distances",
+          "summary": "Euclidean distance with closest-point projection — parametric projection clamped to segments; min over edges for a polygon."
+        },
+        {
+          "name": "Cardinal direction",
+          "summary": "8-way (N/NE/E/…) label for a unit vector via 45° angle bucketing. Used by Region Semantics to label facades."
+        },
+        {
+          "name": "Sutherland–Hodgman clipping",
+          "summary": "Clip a subject polygon against a convex clip polygon by walking edges and intersecting each clip half-plane, keeping inside pieces."
+        },
+        {
+          "name": "Pole of inaccessibility",
+          "summary": "The interior point furthest from any edge, computed via Mapbox-style quadtree subdivision. Used to label rooms at their 'fattest' interior point."
+        },
+        {
+          "name": "Geodesic centroid",
+          "summary": "Centroid weighted by geodesic distance from the polygon boundary — discretize interior, compute distance-to-boundary per cell, weighted average."
+        },
+        {
+          "name": "Max inscribed rectangle",
+          "summary": "Largest rectangle fitting inside a polygon (axis-aligned, oriented, or fixed edge angle) via grid-search rotation plus a 2D scan. The plate-fitter behind the Optimise Rectangle block."
+        },
+        {
+          "name": "Visibility polygon",
+          "summary": "Polygon of points visible from a viewpoint, built by ray-casting against polygon edges and merging hits into a star-polygon."
+        },
+        {
+          "name": "Marching squares",
+          "summary": "Contour extraction from a scalar field on a grid via classic cell-by-cell case lookup. Drives the Contour block."
+        },
+        {
+          "name": "Rectilinear shape classifier",
+          "summary": "Classify a polygon as rectangle / L / T / U / irregular by counting 90°/270° turns and checking ratios."
+        },
+        {
+          "name": "Principal axes",
+          "summary": "Primary and secondary axis directions plus eigenvalues via PCA on vertex coordinates — tells you a polygon's 'long direction.'"
+        },
+        {
+          "name": "Perlin noise",
+          "summary": "Lattice-gradient scalar field on a grid from seed, octaves, frequency. Used by the Noise Texture block for floor patterns."
+        },
+        {
+          "name": "Curve-shortening flow",
+          "summary": "Smooth a closed curve by iteratively moving each point along the inward normal proportional to local curvature."
+        },
+        {
+          "name": "Monte Carlo light",
+          "summary": "Per-cell illumination estimates by sampling random rays from light sources and accumulating hits — a lightweight daylight estimator."
+        }
+      ]
+    },
+    {
+      "group": "Layout & Inscribed Shapes",
+      "blurb": "Fitting maximal rectangles, L-shapes, and T-shapes inside an arbitrary polygon — the plate-fitting machinery behind Site Tools.",
+      "items": [
+        {
+          "name": "Optimise Rectangle",
+          "summary": "N axis-aligned or oriented inscribed rectangles inside a polygon. Wraps the max-inscribed-rectangle for count=1; for N>1 repeatedly inscribes, clips out, and repeats."
+        },
+        {
+          "name": "Optimise L-shape",
+          "summary": "Largest inscribed L (two rectangles sharing a corner): inscribe a rectangle, then extend one corner with a second rectangle along the polygon boundary."
+        },
+        {
+          "name": "Optimise T-shape",
+          "summary": "Largest inscribed T: an inscribed rectangle plus a perpendicular stem from one edge."
+        },
+        {
+          "name": "Inflation Rectangle",
+          "summary": "Grow a rectangle outward from a seed point until it hits the polygon boundary or hits a target area — iteratively expand each side, halt on contact."
+        }
+      ]
+    },
+    {
+      "group": "Partitioning",
+      "blurb": "Splitting a region into meaningful pieces — convex hulls, triangulations, Voronoi tessellations, BSP trees, treemaps.",
+      "items": [
+        {
+          "name": "Convex hull",
+          "summary": "Convex polygon enclosing a point set via Andrew's monotone chain."
+        },
+        {
+          "name": "Convex decomposition",
+          "summary": "Decompose a concave polygon into convex pieces via Hertel–Mehlhorn — triangulate, then remove non-essential diagonals."
+        },
+        {
+          "name": "Steiner convex decomposition",
+          "summary": "Convex decomposition that allows interior Steiner points to reduce piece count versus plain decomposition."
+        },
+        {
+          "name": "Ear-clip Delaunay",
+          "summary": "Triangulate a polygon by ear-clipping, then flip edges until the Delaunay condition is satisfied."
+        },
+        {
+          "name": "Delaunay triangulation",
+          "summary": "Triangle mesh from a (optionally constrained) point set via Bowyer–Watson."
+        },
+        {
+          "name": "Voronoi diagram",
+          "summary": "Voronoi cells (one polygon per seed) as the dual of Delaunay, clipped to a bounding polygon."
+        },
+        {
+          "name": "Weighted Voronoi",
+          "summary": "Voronoi cells where each seed carries an additive or multiplicative weight that modifies the distance metric — useful for area-biased partitioning."
+        },
+        {
+          "name": "Centroidal Voronoi Tessellation",
+          "summary": "Lloyd's algorithm: alternate between Voronoi cells and cell centroids until each cell's centroid coincides with its seed."
+        },
+        {
+          "name": "Binary Space Partition (BSP)",
+          "summary": "Hierarchical axis-aligned split tree from seed points with weights, splitting recursively along the axis that best balances seed weight."
+        },
+        {
+          "name": "Rectangle Floorplan Partitioning (RFP)",
+          "summary": "Tile a region with rectangles whose adjacencies satisfy a given adjacency matrix, via slicing-tree construction."
+        },
+        {
+          "name": "Treemap",
+          "summary": "Squarified treemap — tile a bounding rectangle with sub-rectangles whose areas are proportional to weighted item sizes."
+        }
+      ]
+    },
+    {
+      "group": "Skeleton & Boundary",
+      "blurb": "Medial-axis skeletons and boundary analysis for polygons — branches, junctions, pruning.",
+      "items": [
+        {
+          "name": "Compute skeleton",
+          "summary": "Medial-axis branches of a polygon via distance-transform skeletonization, with pruning of short spurs and boundary-touching branches. Also drives in-circles inscribed-circle visualization."
+        }
+      ]
+    },
+    {
+      "group": "Wall Operations",
+      "blurb": "Cleaning, splitting, mitering, and analyzing wall graphs — the substrate that turns drawn walls into rooms.",
+      "items": [
+        {
+          "name": "Clean walls",
+          "summary": "Deduplicate and merge collinear walls by snapping near-equal endpoints and collapsing co-linear segments."
+        },
+        {
+          "name": "Split walls at intersections",
+          "summary": "Pairwise segment intersection that inserts a shared vertex at every crossing so endpoints become shared."
+        },
+        {
+          "name": "Mitered walls",
+          "summary": "Offset each wall to its thickness band and intersect adjacent bands to compute the mitre vertex — proper polygon corners with thickness."
+        },
+        {
+          "name": "Wall corners",
+          "summary": "Group walls by shared endpoints within tolerance to yield corner nodes with degree and incident edges."
+        },
+        {
+          "name": "Detect auto rooms",
+          "summary": "Build a planar graph from walls and find minimal cycles via face-tracing — this is what makes drawn walls auto-suggest rooms."
+        }
+      ]
+    },
+    {
+      "group": "Placement & Semantics",
+      "blurb": "Placing objects inside rooms and labeling rooms by their spatial role (perimeter, corner, near-core, facade direction).",
+      "items": [
+        {
+          "name": "Run Placement",
+          "summary": "Place an object inside a room along a chosen edge: position along the edge by fraction, offset inward by setback, orient along the edge normal. Drives the Place Object block and recipe-driven furniture placement."
+        },
+        {
+          "name": "Region semantics",
+          "summary": "Tag each room with flags (isPerimeter, isInterior, isCorner, nearCore, nearStair, nearEntry, nearCorridor), facade directions, area, depth, and aspect ratio — by classifying edges as exterior or shared, and measuring proximity to special rooms."
+        }
+      ]
+    },
+    {
+      "group": "DCR & Setback",
+      "blurb": "Regulation-driven number crunching for development control — setbacks, height caps, BUA, FSI statements.",
+      "items": [
+        {
+          "name": "DCR rules table",
+          "summary": "Pure JSON-table lookups distilled from the DCR document: side/front setback, stairs-per-core, cores-per-wing, lifts required, stair width, refuge floors — a single source of truth for regulation numbers."
+        },
+        {
+          "name": "Circular Setback Solver",
+          "summary": "Fixed-point iteration over the circular dependency height → side setback → buildable rectangle → plate → floors → height. Converges when plate equals buildable, or proves infeasibility when implied height exceeds the cap. Includes iteration trace and 'Show on Canvas.'"
+        },
+        {
+          "name": "BUA Calculator",
+          "summary": "Deterministic compute pipeline: plot polygon, GCR%, max FSI, height, floor-to-floor, amenity/LOS, premium/TDR/scheme/fungible multipliers, cores, and floor plate → FSI Statement, Construction Area, Core Estimate, Massing feasibility."
+        }
+      ]
+    },
+    {
+      "group": "Visualization Blocks",
+      "blurb": "UI-only blocks that wire the algorithms above into interactive canvas tools.",
+      "items": [
+        {
+          "name": "Path Setter",
+          "summary": "Interactive polyline path along a polygon — used as the seed for stair and corridor placement."
+        },
+        {
+          "name": "Polygon Unroll",
+          "summary": "Flatten a polygon's perimeter onto a number line for one-axis layout reasoning."
+        },
+        {
+          "name": "Bounding Shapes",
+          "summary": "Minimum axis-aligned bbox, minimum-area oriented bbox, and minimum enclosing circle for any polygon."
+        },
+        {
+          "name": "In Circles",
+          "summary": "Packed inscribed circles inside a polygon via distance transform."
+        },
+        {
+          "name": "Smoothing",
+          "summary": "Curve-shortening flow exposed through a UI slider for live polygon smoothing."
+        },
+        {
+          "name": "Tiling",
+          "summary": "Periodic tile patterns clipped to a polygon."
+        },
+        {
+          "name": "Meshing",
+          "summary": "Discretize a polygon to a mesh suitable for downstream simulation or rendering."
+        },
+        {
+          "name": "Massing",
+          "summary": "Extrude floor plates by floor count for a 3D massing preview."
+        },
+        {
+          "name": "Splitting Actions",
+          "summary": "Interactive cut tools — line cut and polygon subtract — on a working polygon."
+        },
+        {
+          "name": "Inset Polygon",
+          "summary": "Per-edge inward offset — the algorithm wired to 'Show on Canvas' from the Circular Setback Solver."
+        },
+        {
+          "name": "Fill Area",
+          "summary": "Flood-fill enclosed regions inside a polygon, returning each region as its own sub-polygon."
+        }
+      ]
+    }
+  ]
+}

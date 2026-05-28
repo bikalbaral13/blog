@@ -1,72 +1,36 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Bikal Baral — Personal Site</title>
-  <meta name="description" content="Software developer, civil engineer, and AI/automation builder based in Pokhara, Nepal." />
-  <link rel="stylesheet" href="style.css" />
-</head>
-<body>
-  <header class="nav">
-    <a class="brand" href="#home">BB</a>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#projects">Projects</a>
-      <a href="#skills">Skills</a>
-      <a href="#experience">Experience</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <button id="themeToggle" class="theme-btn" aria-label="Toggle theme">◐</button>
-  </header>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0e1116" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#fbfbfd" media="(prefers-color-scheme: light)" />
+    <title>Bikal Baral — Software Developer · Civil Engineer · AI Builder</title>
+    <meta name="description" content="Software developer, civil engineer, and AI/automation builder based in Pokhara, Nepal. Computational geometry, BIM automation, and 50+ essays in English and Nepali." />
+    <meta name="author" content="Bikal Baral" />
 
-  <main>
-    <section id="home" class="hero">
-      <img id="photo" class="photo" alt="" />
-      <div class="hero-text">
-        <h1 id="name"></h1>
-        <p id="tagline" class="tagline"></p>
-        <p id="location" class="muted"></p>
-        <div class="hero-actions">
-          <a id="resumeLink" class="btn primary" download>Download CV</a>
-          <a href="#contact" class="btn">Contact</a>
-        </div>
-      </div>
-    </section>
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Bikal Baral — Software Developer · Civil Engineer · AI Builder" />
+    <meta property="og:description" content="Computational geometry, BIM automation, AI tooling, and writing — from Pokhara, Nepal." />
+    <meta property="og:image" content="/assets/photos/bikal_photo.png" />
+    <meta property="og:locale" content="en_US" />
 
-    <section id="about" class="section">
-      <h2>About</h2>
-      <p id="bio"></p>
-    </section>
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Bikal Baral" />
+    <meta name="twitter:description" content="Software developer, civil engineer, and AI/automation builder." />
+    <meta name="twitter:image" content="/assets/photos/bikal_photo.png" />
 
-    <section id="projects" class="section">
-      <h2>Projects</h2>
-      <div id="projectGrid" class="grid"></div>
-    </section>
-
-    <section id="skills" class="section">
-      <h2>Skills</h2>
-      <div id="skillGroups" class="skill-groups"></div>
-    </section>
-
-    <section id="experience" class="section">
-      <h2>Experience</h2>
-      <div id="experienceList" class="timeline"></div>
-
-      <h2 style="margin-top:3rem">Education</h2>
-      <div id="educationList" class="timeline"></div>
-    </section>
-
-    <section id="contact" class="section">
-      <h2>Contact</h2>
-      <ul id="contactList" class="contact-list"></ul>
-    </section>
-  </main>
-
-  <footer>
-    <p>© <span id="year"></span> <span id="footerName"></span> — built with vanilla HTML/CSS/JS.</p>
-  </footer>
-
-  <script src="app.js"></script>
-</body>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/assets/photos/bikal_photo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-bg text-text">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
 </html>

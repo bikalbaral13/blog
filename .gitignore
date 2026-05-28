@@ -4,3 +4,17 @@ node_modules/
 .vscode/
 .idea/
 *.log
+
+# Build output
+dist/
+
+# Local archive of the previous vanilla site
+.legacy/
+
+# Generated TypeScript artifacts
+*.tsbuildinfo
+vite.config.d.ts
+vite.config.js
+
+# Local-only intermediate
+wp_posts.json
